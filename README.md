@@ -14,7 +14,7 @@ Data were collected over multiple days in a dedicated indoor experimental facili
 
 The same type of fine sand was used throughout data collection. All recordings were acquired under natural illumination, primarily during daytime, with some collected in the evening. Artificial illumination was avoided because its temporal flickering can induce substantial irrelevant events. Illumination intensity was not deliberately controlled or varied.
 
-![Top view showing the airflow path, the fixed 2.5 m camera–anemometer separation, and the 3, 4, or 5 m distance from the platform to the dust source](Picture/acquisition-setup.png)
+![Top view of the blower, reference anemometer, and fan-shaped spread of sand events inside the camera field of view](Picture/acquisition-setup.png)
 
 | Instrument or parameter | Specification |
 | --- | --- |
