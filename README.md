@@ -25,8 +25,6 @@ The same type of fine sand was used throughout data collection. All recordings w
 | Wind speed measurement | 0–40 m/s range, 0.01 m/s resolution, ±(0.5 m/s + 2% of full scale) accuracy |
 | Wind direction measurement | 0–360° range, 1° resolution, ±3° accuracy |
 | Reference sensor sampling rate | 1 Hz |
-| Camera-to-anemometer separation | Fixed at 2.5 m |
-| Dust-source distance | 3, 4, or 5 m from the robotic platform |
 
 | Front view of the camera platform | Reference wind sensor |
 | --- | --- |
@@ -49,8 +47,6 @@ The task is to estimate the wind vector at the reference anemometer using only e
 Airflow moves dust through the camera’s field of view. Moving dust changes the brightness at individual pixels, which triggers events. The spatial and temporal patterns of these events provide indirect cues about the airflow driving the visible dust.
 
 The camera observes dust motion across its field of view, while the reference sensor measures wind at a single location. The benchmark pairs these two observations in time. Airflow can vary across space, so the benchmark does not assume that the wind is uniform across the observed region or that image motion corresponds point by point to the reference reading. The prediction target is the wind state at the reference sensor.
-
-The event camera and reference anemometer are separated by a fixed distance of 2.5 m. Across recordings, the distance from the dust source to the robotic platform varies among 3, 4, and 5 m.
 
 For a target timestamp, the model receives only events recorded up to that time. The reference measurement at that timestamp defines the prediction target.
 
