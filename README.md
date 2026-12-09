@@ -95,7 +95,7 @@ Percentages are computed within each split. Zero wind speed is reported separate
 
 The figure shows one measured example for each wind-speed mode. Each panel compares wind-speed observations from the wind-source side and the platform side. Readings were paired one to one by timestamp within a tolerance of 0.65 s. The horizontal axis shows elapsed time from the first camera event, and the panels share the same axis scales.
 
-![Paired wind-speed traces for Mode 1 (Low → Medium → High), Mode 2 (High → Medium → Low), and Mode 3 (Low → High → Low)](Picture/measured-wind-modes.png)
+![Paired wind-speed traces for Low → Medium → High, High → Medium → Low, and Low → High → Low (Degraded perception)](Picture/measured-wind-modes.png)
 
 Low, Medium, and High denote the wind-speed levels in each mode.
 
