@@ -93,13 +93,11 @@ Percentages are computed within each split. Zero wind speed is reported separate
 
 ## 4. Measured wind speed under three airflow modes
 
-The figure shows three real wind-speed traces, one per recorded airflow mode. All three examples come from the same acquisition batch at a dust-source distance of 3 m. Each dot is an instantaneous reference sensor reading within the corresponding event recording. The x-axis uses elapsed time from the first camera event, and all panels share the same axes.
+The figure shows one measured example for each wind-speed mode. Each panel compares wind-speed observations from the wind-source side and the platform side. Readings were paired one to one by timestamp within a tolerance of 0.65 s. The horizontal axis shows elapsed time from the first camera event, and the panels share the same axis scales.
 
-![Measured reference wind speed for Mode 1 (Low → Medium → High), Mode 2 (High → Medium → Low), and Mode 3 (Low → High → Low)](Picture/measured-wind-modes.png)
+![Paired wind-speed traces for Mode 1 (Low → Medium → High), Mode 2 (High → Medium → Low), and Mode 3 (Low → High → Low)](Picture/measured-wind-modes.png)
 
-Low, Medium, and High denote the sequence of wind-speed levels in each mode.
-
-These acquisition examples illustrate within-recording wind variation for the three mode IDs.
+Low, Medium, and High denote the wind-speed levels in each mode.
 
 ## 5. Timestamp alignment
 
@@ -111,21 +109,15 @@ In daytime preprocessing, each sensor file is cropped at the sample nearest to t
 
 The dataset is partitioned at the recording level into training, validation, and test sets. Recordings from the same acquisition day or batch are assigned exclusively to a single split. Consequently, neither overlapping temporal windows from the same recording nor recordings from the same acquisition batch are shared across splits. Acquisition dates and batches can be traced through the original filenames and acquisition logs.
 
-## 7. Condition-wise evaluation
+## 7. Dataset coverage by wind-speed mode
 
-The nine acquisition conditions combine three blower modes with three dust-source distances. The camera-to-anemometer separation is 2.5 m in all nine conditions. The full-dataset counts describe coverage, while the test counts are the denominators for condition-wise performance.
+The table summarizes the recordings and prediction targets for each wind-speed mode.
 
-| Mode | Dust-source distance (m) | All recordings | All targets | Test recordings | Test targets | Direction-valid test targets |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 3 | 20 | 721 | 5 | 180 | 140 |
-| 1 | 4 | 20 | 646 | 4 | 97 | 96 |
-| 1 | 5 | 23 | 749 | 4 | 135 | 114 |
-| 2 | 3 | 18 | 631 | 2 | 74 | 66 |
-| 2 | 4 | 16 | 545 | 2 | 73 | 71 |
-| 2 | 5 | 19 | 684 | 2 | 74 | 74 |
-| 3 | 3 | 22 | 905 | 4 | 159 | 149 |
-| 3 | 4 | 18 | 674 | 2 | 67 | 60 |
-| 3 | 5 | 19 | 695 | 2 | 78 | 72 |
+| Mode | All recordings | All targets | Test recordings | Test targets | Direction-valid test targets |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | 63 | 2,116 | 13 | 412 | 350 |
+| 2 | 53 | 1,860 | 6 | 221 | 211 |
+| 3 | 59 | 2,274 | 8 | 304 | 281 |
 
 ## 8. Training and model reproducibility
 
